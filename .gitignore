@@ -34,3 +34,6 @@ run-data/
 .classpath
 .project
 .settings/
+
+# Keep the Gradle wrapper executable in a fresh clone
+!gradle/wrapper/gradle-wrapper.jar
